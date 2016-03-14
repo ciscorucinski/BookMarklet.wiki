@@ -1,0 +1,1 @@
+[Bookmarklet](https://raw.githubusercontent.com/ciscorucinski/BookMarklet/master/BernieTimelineNotifications.js)
